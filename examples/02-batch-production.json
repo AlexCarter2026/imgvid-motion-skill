@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.0.0",
+  "skill": "imgvid-motion-skill",
+  "scenario": "6-Shot Brand Storyboard with Unified Lighting & Color Temp",
+  "tool": "https://imgvid.net/video",
+  "input": {
+    "keyframes": 6,
+    "preStep": "image-to-image-color-lock",
+    "fps": 24,
+    "export": "mp4-crf19"
+  },
+  "expectedQaOutcome": {
+    "visualContinuity": "high",
+    "avgClipSizeMb": "<= 8"
+  }
+}

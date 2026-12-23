@@ -1,0 +1,15 @@
+{
+  "schemaVersion": "1.0.0",
+  "skill": "imgvid-motion-skill",
+  "scenario": "Fixing Flicker & Cropping on Landscape Architectural Photo",
+  "tool": "https://imgvid.net/video",
+  "input": {
+    "source": "hotel-lobby-16x9.jpg",
+    "target": "9:16-vertical",
+    "fix": "outpaint-to-9x16-first-and-lock-steady-lighting"
+  },
+  "expectedQaOutcome": {
+    "straightVerticals": true,
+    "zeroFlicker": true
+  }
+}

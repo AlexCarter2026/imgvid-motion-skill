@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "1.0.0",
+  "skill": "imgvid-motion-skill",
+  "scenario": "Product Still -> 9:16 30fps Vertical Ad Clip",
+  "tool": "https://imgvid.net/video",
+  "input": {
+    "source": "sneaker-studio.png",
+    "aspect": "9:16",
+    "fps": 30,
+    "cameraMove": "slow-dolly-in",
+    "durationSec": 5
+  },
+  "expectedQaOutcome": {
+    "pixelFormat": "yuv420p",
+    "faststart": true,
+    "zeroLabelWarp": true
+  }
+}
